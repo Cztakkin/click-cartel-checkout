@@ -1,0 +1,1 @@
+{"dependencies":{"dotenv":"^16.4.5","express":"^4.19.2","stripe":"^18.0.0"},"description":"Minimal Stripe Checkout (Embedded form, ui_mode=form) server for Click Cartel","main":"server.js","name":"click-cartel-checkout","private":true,"scripts":{"start":"node server.js"},"type":"commonjs","version":"1.0.0"}
